@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/heruruben-hub/pitch-a-game-20261202/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/heruruben-hub/pitch-a-game-20261202/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57?utm_source=github&utm_medium=readme&utm_campaign=u-shino-pitch-a-game-in-one-line-a0014c57)
 
-A one-line game pitch for the make.fun bounty "Pitch a Game in One Line". The program writes a single original, funny pitch line (129 characters) to `entry.txt` in the output directory.
+A one-line game pitch for the make.fun bounty "Pitch a Game in One Line". The program writes a single original pitch line (126 characters) to `entry.txt` in the output directory.
 
-The pitch: **JUNK MAIL** — a roguelike where you're a spam email dodging filters and phishing traps to reach the one human who reads their inbox.
+The pitch: **UNDERTOW** — you're a lifeguard who rewinds drowning victims' last ten seconds, and every rescue erases one memory of your own.
 
 ## Run it
 
